@@ -1,12 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#4F88FF" />
-      <stop offset="1" stop-color="#8B5CF6" />
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="17" fill="#15151F" />
-  <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)" opacity=".94" />
-  <path d="M17 45V19h10.2c6.5 0 10.6 3.4 10.6 9 0 3.7-1.8 6.5-5 7.9L40 45h-7l-6.1-8.1H23V45h-6Zm6-13.5h4.1c3 0 4.7-1.2 4.7-3.5s-1.7-3.5-4.7-3.5H23v7Z" fill="white" />
-  <path d="M40.5 19H47v26h-6.5z" fill="white" opacity=".84" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="RA — Riccardo Agostini">
+  <rect width="64" height="64" rx="10" fill="#141618" />
+  <g fill="#f3f2ef" fill-rule="evenodd">
+    <path d="M8 18h11c7 0 11 3.5 11 9 0 4-2 7-6 8.5L32 46h-6l-7.5-10H13v10H8V18Zm5 4.5v9h6c4 0 6-1.5 6-4.5s-2-4.5-6-4.5h-6Z" />
+    <path d="m35 46 9-28h5l9 28h-5.5l-2-6.5h-9l-2 6.5H35Zm8-11h6l-3-10-3 10Z" />
+  </g>
 </svg>
