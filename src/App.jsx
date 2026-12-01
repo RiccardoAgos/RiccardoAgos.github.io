@@ -1,10 +1,20 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Hero from './sections/Hero'
+import SiteHeader from './sections/SiteHeader'
 import ContentSection from './sections/ContentSection'
 import Footer from './sections/Footer'
 
 function App() {
   const [activeSection, setActiveSection] = useState('projects')
+  const sectionSwitch = useRef(null)
+
+  function selectSection(section) {
+    setActiveSection(section)
+    sectionSwitch.current?.scrollIntoView({
+      block: 'start',
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+    })
+  }
   const [language, setLanguage] = useState(() => {
     const savedLanguage = window.localStorage.getItem('portfolio-language')
 
@@ -32,13 +42,21 @@ function App() {
   return (
     <main className="page-shell">
       <div className="page-container">
-        <Hero
-          activeSection={activeSection}
-          setActiveSection={setActiveSection}
-          language={language}
-          setLanguage={setLanguage}
-        />
-        <ContentSection activeSection={activeSection} language={language} />
+        <SiteHeader language={language} setLanguage={setLanguage} />
+        <Hero language={language} />
+        <nav className="section-navigation" ref={sectionSwitch} aria-label={language === 'it' ? 'Sezioni del portfolio' : 'Portfolio sections'}>
+          <div className="section-switch">
+            <button type="button" aria-pressed={activeSection === 'projects'} onClick={() => selectSection('projects')}>
+              {language === 'it' ? 'Progetti' : 'Projects'}
+            </button>
+            <button type="button" aria-pressed={activeSection === 'resume'} onClick={() => selectSection('resume')}>
+              {language === 'it' ? 'Percorso professionale' : 'Professional background'}
+            </button>
+          </div>
+        </nav>
+        <div id="section-content" className="screen-content">
+          <ContentSection activeSection={activeSection} language={language} />
+        </div>
         <Footer language={language} />
       </div>
     </main>

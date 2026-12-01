@@ -1,6 +1,5 @@
 import CV from './CV'
 import ProjectExplorer from './ProjectExplorer'
-import Contact from './Contact'
 
 function ContentSection({ activeSection, language }) {
   return (
@@ -8,7 +7,6 @@ function ContentSection({ activeSection, language }) {
 
         {activeSection === 'resume' && <CV language={language} />}
         {activeSection === 'projects' && <ProjectExplorer language={language} />}
-        {activeSection === 'contact' && <Contact language={language} />}
 
     </section>
   )
