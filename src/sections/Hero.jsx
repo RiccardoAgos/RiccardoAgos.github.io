@@ -1,9 +1,9 @@
 const copy = {
   it: {
     intro: 'Ciao, sono',
-    role: 'Mobile & Web Developer',
+    role: 'Software Engineer',
     description:
-      'Progetto prodotti digitali completi: dall’esperienza mobile al backend, fino alla pubblicazione e all’integrazione di assistenti AI testuali e vocali.',
+      'Trasformo esigenze concrete in soluzioni digitali, combinando sviluppo software, agenti AI e automazione per organizzare informazioni, semplificare attività e supportare decisioni.',
     projects: 'Progetti',
     resume: 'CV',
     contact: 'Contattami',
@@ -11,9 +11,9 @@ const copy = {
   },
   en: {
     intro: 'Hi, I’m',
-    role: 'Mobile & Web Developer',
+    role: 'Software Engineer',
     description:
-      'I build complete digital products: from mobile experience and backend architecture to publishing and integrated text and voice AI assistants.',
+      'I turn practical needs into digital solutions, combining software development, AI agents and automation to organize information, simplify tasks and support decisions.',
     projects: 'Projects',
     resume: 'Resume',
     contact: 'Contact me',
@@ -27,7 +27,7 @@ function Hero({ activeSection, setActiveSection, language, setLanguage }) {
   return (
     <section className="hero-section">
       <header className="site-header">
-        <span className="site-brand">Riccardo Agostini<span>.</span></span>
+        <span className="site-brand">Personal website<span>.</span></span>
         <div className="language-switch" role="group" aria-label={t.languageLabel}>
           <button
             className={language === 'it' ? 'language-chip active' : 'language-chip'}

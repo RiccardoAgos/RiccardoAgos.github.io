@@ -17,12 +17,12 @@ function App() {
 
   useEffect(() => {
     const descriptions = {
-      it: 'Portfolio di Riccardo Agostini, sviluppatore di applicazioni mobile e web specializzato in React Native, servizi cloud e assistenti AI testuali e vocali.',
-      en: 'Portfolio of Riccardo Agostini, a mobile and web developer focused on React Native, cloud services and text and voice AI assistants.',
+      it: 'Portfolio di Riccardo Agostini, Software Engineer con focus su agenti AI, interfacce conversazionali e automazione.',
+      en: 'Portfolio of Riccardo Agostini, a Software Engineer focused on AI agents, conversational interfaces and automation.',
     }
 
     document.documentElement.lang = language
-    document.title = 'Riccardo Agostini | Mobile & Web Developer'
+    document.title = 'Riccardo Agostini | Software Engineer'
     document
       .querySelector('meta[name="description"]')
       ?.setAttribute('content', descriptions[language])

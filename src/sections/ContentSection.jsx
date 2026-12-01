@@ -1,5 +1,5 @@
 import CV from './CV'
-import Projects from './Projects'
+import ProjectExplorer from './ProjectExplorer'
 import Contact from './Contact'
 
 function ContentSection({ activeSection, language }) {
@@ -7,7 +7,7 @@ function ContentSection({ activeSection, language }) {
     <section className="content-card">
 
         {activeSection === 'resume' && <CV language={language} />}
-        {activeSection === 'projects' && <Projects language={language} />}
+        {activeSection === 'projects' && <ProjectExplorer language={language} />}
         {activeSection === 'contact' && <Contact language={language} />}
 
     </section>

@@ -33,7 +33,7 @@ function Contact({ language }) {
       <div className="contact-grid">
         <a href="mailto:r.agos1998@gmail.com" className="contact-preview-card">
           <div className="contact-preview-top">
-            <div className="contact-logo-placeholder">✉</div>
+            <div className="contact-logo-placeholder"><img className="email-logo" src="/social/email.svg" alt="" aria-hidden="true" /></div>
             <div>
               <h4>Email</h4>
               <p>r.agos1998@gmail.com</p>
