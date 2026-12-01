@@ -57,7 +57,12 @@ function Hero({ activeSection, setActiveSection, language, setLanguage }) {
         <h2>{t.role}</h2>
 
         </div>
-        <p className="hero-description">{t.description}</p>
+        <div className="hero-aside">
+          <div className="hero-portrait">
+            <img src="/profile/riccardo-agostini.png" alt={language === 'it' ? 'Ritratto di Riccardo Agostini' : 'Portrait of Riccardo Agostini'} width="168" height="168" fetchPriority="high" />
+          </div>
+          <p className="hero-description">{t.description}</p>
+        </div>
       </div>
 
       <div className="tabs-row">

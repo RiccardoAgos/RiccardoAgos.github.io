@@ -986,3 +986,13 @@ h4 {
   .bot-usage-steps { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .bot-usage h4 { font-size: 28px; }
 }
+
+/* Portrait and introduction share the right-hand column. */
+.hero-card { align-items: center; }
+.hero-aside { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; min-width: 0; }
+.hero-portrait { width: 168px; height: 168px; flex-shrink: 0; overflow: hidden; border-radius: 50%; border: 1px solid #59616a; background: #dcd7ce; }
+.hero-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 38%; transform: scale(1.45); transform-origin: 50% 40%; }
+@media (max-width: 650px) {
+  .hero-aside { gap: 20px; }
+  .hero-portrait { width: 144px; height: 144px; }
+}
