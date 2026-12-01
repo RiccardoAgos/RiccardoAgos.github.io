@@ -33,11 +33,11 @@ const projects = {
       approachTitle: 'The solution',
       approach: 'The group opens an event and keeps chatting normally. On request, the bot extracts dates, places and availability, shows the most supported option and flags points needing clarification. The /proposte command also shows the alternatives.',
       galleryTitle: 'From conversation to a decision.',
-      galleryIntro: 'One dinner, two dates and a change of plans. An illustrative conversation in Italian shows how the bot brings it together.',
+      galleryIntro: 'One dinner, two dates and a change of plans. An illustrative conversation shows how the bot brings it together.',
       scenes: [
-        { image: 'event-conversation', title: 'The group chats. The replies overlap.', description: 'Luca suggests Friday and Saturday. Marco gives a tentative answer; Sara changes her availability. The summary needs to reflect the latest reply without counting anyone twice.', alt: 'Illustrative Telegram chat in Italian: Luca suggests two dates, Marco prefers Saturday and Sara changes her availability from Friday to Saturday.' },
-        { image: 'event-summary', title: 'One summary to see where things stand.', description: 'The /riepilogo command identifies Saturday with three positive replies. Date, time and location appear together, so the group can check the result and decide.', alt: 'Event Assistant demo summary in Italian: Saturday, June 19, 2027 at 8 pm at Pizzeria Centro, with three positive replies.' },
-        { image: 'event-proposals', title: 'The other options stay in view.', description: 'The /proposte command compares both dates. Yes, no and maybe counts explain why one option has more support while keeping the alternatives visible.', alt: 'Illustrative comparison in Italian: Friday has one yes, one no and one maybe; Saturday has three yes replies.' },
+        { image: 'event-conversation', title: 'The group chats. The replies overlap.', description: 'Luca suggests Friday and Saturday. Marco gives a tentative answer; Sara changes her availability. The summary needs to reflect the latest reply without counting anyone twice.', alt: 'Illustrative Telegram chat: Luca suggests two dates, Marco prefers Saturday and Sara changes her availability from Friday to Saturday.' },
+        { image: 'event-summary', title: 'One summary to see where things stand.', description: 'The /riepilogo command identifies Saturday with three positive replies. Date, time and location appear together, so the group can check the result and decide.', alt: 'Event Assistant demo summary: Saturday, June 19, 2027 at 8 pm at Pizzeria Centro, with three positive replies.' },
+        { image: 'event-proposals', title: 'The other options stay in view.', description: 'The /proposte command compares both dates. Yes, no and maybe counts explain why one option has more support while keeping the alternatives visible.', alt: 'Illustrative comparison: Friday has one yes, one no and one maybe; Saturday has three yes replies.' },
       ],
       engineeringTitle: 'AI interprets. Application code validates and counts.',
       engineering: 'I separated information extraction from the logic calculating the result. The agent returns structured data validated with Zod; code links availability to the original authors, applies changed preferences and selects the options with the most positive replies.',
@@ -81,11 +81,11 @@ const projects = {
       approachTitle: 'The solution',
       approach: 'A compact text format and a rule-based parser turn the message into an event. Before saving, the bot validates dates, times and conflicts. Commands show today’s agenda, the next seven days or future appointments.',
       galleryTitle: 'A conflict caught before saving.',
-      galleryIntro: 'An existing workout, an overlapping appointment and a corrected time. Illustrative chats in Italian show how the existing schedule stays intact.',
+      galleryIntro: 'An existing workout, an overlapping appointment and a corrected time. Illustrative chats show how the existing schedule stays intact.',
       scenes: [
-        { image: 'scheduler-create', title: 'An appointment goes on the agenda.', description: 'One message specifies a title, start, end and date. The bot confirms the entry and assigns an ID that can also be used to delete it.', alt: 'Illustrative chat in Italian: a workout from 6 to 7:30 pm on January 17, 2027 is saved as event 12.' },
-        { image: 'scheduler-conflict', title: 'An overlapping entry is stopped.', description: 'The 7 pm appointment overlaps the workout. The bot refuses to save it and shows the conflicting event. Moving it to 7:30 pm makes the intervals adjacent, so the appointment is accepted.', alt: 'Illustrative chat in Italian: a 7 pm appointment is refused because it overlaps a workout; a 7:30 pm appointment is accepted.' },
-        { image: 'scheduler-agenda', title: 'The agenda stays within reach.', description: 'The /oggi command lists appointments in time order. The 9 am reminder shows today’s agenda, while the 11 pm reminder previews tomorrow’s appointments.', alt: 'Illustrative agenda and morning reminder in Italian: a workout from 6 to 7:30 pm followed by an appointment until 8 pm.' },
+        { image: 'scheduler-create', title: 'An appointment goes on the agenda.', description: 'One message specifies a title, start, end and date. The bot confirms the entry and assigns an ID that can also be used to delete it.', alt: 'Illustrative chat: a workout from 6 to 7:30 pm on January 17, 2027 is saved as event 12.' },
+        { image: 'scheduler-conflict', title: 'An overlapping entry is stopped.', description: 'The 7 pm appointment overlaps the workout. The bot refuses to save it and shows the conflicting event. Moving it to 7:30 pm makes the intervals adjacent, so the appointment is accepted.', alt: 'Illustrative chat: a 7 pm appointment is refused because it overlaps a workout; a 7:30 pm appointment is accepted.' },
+        { image: 'scheduler-agenda', title: 'The agenda stays within reach.', description: 'The /oggi command lists appointments in time order. The 9 am reminder shows today’s agenda, while the 11 pm reminder previews tomorrow’s appointments.', alt: 'Illustrative agenda and morning reminder: a workout from 6 to 7:30 pm followed by an appointment until 8 pm.' },
       ],
       engineeringTitle: 'Explicit rules, valid dates and preserved data.',
       engineering: 'The parser uses Luxon to interpret dates in the Europe/Rome timezone. It includes checks for past dates, leap years and ambiguous daylight-saving times. JSON storage uses atomic writes; invalid data is reported rather than silently reset.',
@@ -157,7 +157,7 @@ export default function BotCaseStudy({ projectId, language }) {
   const t = project[language]
   const access = botAccess[projectId]
   const usage = access[language]
-  const demo = language === 'it' ? 'Chat ricostruite a scopo dimostrativo · nomi e dati fittizi' : 'Reconstructed demo chats · fictional names and data'
+  const demo = language === 'it' ? 'Chat ricostruite a scopo dimostrativo · nomi e dati fittizi' : 'Reconstructed demo chats · English translation · fictional names and data'
   return (
     <article className="bot-case-study">
       <header className="bot-case-header">
@@ -195,8 +195,8 @@ export default function BotCaseStudy({ projectId, language }) {
         <div className="bot-scene-grid">
           {t.scenes.map(scene => (
             <figure className="bot-scene" key={scene.image}>
-              <a className="bot-scene-image" href={`/bots/${scene.image}.svg`} target="_blank" rel="noreferrer" aria-label={`${language === 'it' ? 'Apri immagine' : 'Open image'}: ${scene.title}`}>
-                <img src={`/bots/${scene.image}.svg`} alt={scene.alt} loading="lazy" />
+              <a className="bot-scene-image" href={`/bots/${language}/${scene.image}.svg`} target="_blank" rel="noreferrer" aria-label={`${language === 'it' ? 'Apri immagine' : 'Open image'}: ${scene.title}`}>
+                <img src={`/bots/${language}/${scene.image}.svg`} alt={scene.alt} loading="lazy" />
               </a>
               <figcaption><h5>{scene.title}</h5><p>{scene.description}</p></figcaption>
             </figure>

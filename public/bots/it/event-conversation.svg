@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="it" xml:lang="it" width="540" height="738" viewBox="0 0 540 738" font-family="Arial,Helvetica,sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Cena tra amici — conversazione dimostrativa</title>
+<desc id="desc">Esempio ricostruito con nomi e dati fittizi, non una schermata di conversazioni reali.</desc>
+<defs><pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="15" cy="15" r="1" fill="#93afc1" opacity=".1"/></pattern></defs>
+<rect width="540" height="738" rx="24" fill="#15212b"/>
+<rect width="540" height="738" rx="24" fill="url(#dots)"/>
+<path d="M24 0H516Q540 0 540 24V108H0V24Q0 0 24 0" fill="#20303e"/>
+<path d="M31 44L20 55L31 66" fill="none" stroke="#a7c7dc" stroke-width="3"/>
+<circle cx="72" cy="54" r="23" fill="#3e83af"/>
+<text x="72" y="61" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#fff">C</text>
+<text x="110" y="46" fill="#edf4f8" font-size="23" font-weight="700">Cena tra amici</text>
+<text x="110" y="74" fill="#a7becd" font-size="17">Gruppo · scenario di esempio</text>
+<g font-family="Arial,Helvetica,sans-serif"><rect x="24" y="142" width="446" height="166" rx="17" fill="#23313d"/><text x="44" y="171" fill="#9ed6fa" font-size="17" font-weight="700">Luca</text><text x="44" y="203" fill="#edf4f8" font-size="23">Venerdì 18 o sabato 19</text><text x="44" y="232" fill="#edf4f8" font-size="23">giugno, alle 20 alla Pizzeria</text><text x="44" y="261" fill="#edf4f8" font-size="23">Centro? Per me vanno bene</text><text x="44" y="290" fill="#edf4f8" font-size="23">entrambi.</text><rect x="24" y="324" width="446" height="79" rx="17" fill="#23313d"/><text x="44" y="353" fill="#9ed6fa" font-size="17" font-weight="700">Sara</text><text x="44" y="385" fill="#edf4f8" font-size="23">Venerdì ci sono!</text><rect x="24" y="419" width="446" height="79" rx="17" fill="#23313d"/><text x="44" y="448" fill="#9ed6fa" font-size="17" font-weight="700">Marco</text><text x="44" y="480" fill="#edf4f8" font-size="23">Venerdì forse. Sabato sì.</text><rect x="24" y="514" width="446" height="108" rx="17" fill="#23313d"/><text x="44" y="543" fill="#9ed6fa" font-size="17" font-weight="700">Sara</text><text x="44" y="575" fill="#edf4f8" font-size="23">Cambio programma: venerdì no,</text><text x="44" y="604" fill="#edf4f8" font-size="23">sabato sì.</text></g>
+<rect x="18" y="673" width="504" height="43" rx="20" fill="#233441"/>
+<text x="40" y="700" fill="#b0c2cf" font-size="17" font-family="Arial,sans-serif">Conversazione dimostrativa · dati fittizi</text>
+</svg>

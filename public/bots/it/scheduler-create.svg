@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="it" xml:lang="it" width="540" height="548" viewBox="0 0 540 548" font-family="Arial,Helvetica,sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Scheduler Bot — conversazione dimostrativa</title>
+<desc id="desc">Esempio ricostruito con nomi e dati fittizi, non una schermata di conversazioni reali.</desc>
+<defs><pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="15" cy="15" r="1" fill="#93afc1" opacity=".1"/></pattern></defs>
+<rect width="540" height="548" rx="24" fill="#15212b"/>
+<rect width="540" height="548" rx="24" fill="url(#dots)"/>
+<path d="M24 0H516Q540 0 540 24V108H0V24Q0 0 24 0" fill="#20303e"/>
+<path d="M31 44L20 55L31 66" fill="none" stroke="#a7c7dc" stroke-width="3"/>
+<circle cx="72" cy="54" r="23" fill="#3e83af"/>
+<text x="72" y="61" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#fff">S</text>
+<text x="110" y="46" fill="#edf4f8" font-size="23" font-weight="700">Scheduler Bot</text>
+<text x="110" y="74" fill="#a7becd" font-size="17">Agenda personale · esempio</text>
+<g font-family="Arial,Helvetica,sans-serif"><rect x="70" y="142" width="446" height="108" rx="17" fill="#285d80"/><text x="90" y="171" fill="#9ed6fa" font-size="17" font-weight="700">Tu</text><text x="90" y="203" fill="#edf4f8" font-size="23">Allenamento 18:00 19:30</text><text x="90" y="232" fill="#edf4f8" font-size="23">17/01/2027</text><rect x="24" y="266" width="446" height="166" rx="17" fill="#23313d"/><text x="44" y="295" fill="#9ed6fa" font-size="17" font-weight="700">Scheduler Bot</text><text x="44" y="327" fill="#edf4f8" font-size="23">Impegno salvato</text><text x="44" y="356" fill="#edf4f8" font-size="23">#12 18:00–19:30</text><text x="44" y="385" fill="#edf4f8" font-size="23">Allenamento</text><text x="44" y="414" fill="#edf4f8" font-size="23">domenica 17/01/2027</text></g>
+<rect x="18" y="483" width="504" height="43" rx="20" fill="#233441"/>
+<text x="40" y="510" fill="#b0c2cf" font-size="17" font-family="Arial,sans-serif">Conversazione dimostrativa · dati fittizi</text>
+</svg>
